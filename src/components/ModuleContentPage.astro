@@ -9,7 +9,7 @@ import { downloadExists } from '../utils/fileInfo'
 import { VIDEO_META, isoDuration } from 'src/data/videoMeta'
 import { Icon } from 'astro-icon/components'
 import { localizePath } from 'src/i18n/i18n'
-import { getModule, introMaterials, teachersGuideBook } from 'src/data/modules'
+import { getModule, introMaterials } from 'src/data/modules'
 import type { ModuleId } from 'src/data/modules'
 import { modulePartsData, mergeParts, MATERIAL_LANGUAGE_LABELS, languageDownloadName } from 'src/data/moduleParts'
 import type { LanguagePackage, TranslationPart, TeachingGuide, RelatedModuleCard, MergedPart, MergedMaterial, MergedActivityStep, PartMeta } from 'src/data/moduleParts'
@@ -79,10 +79,6 @@ const headerButtons = [
   {
     text: t('pages.hub.contentPage.downloadIntro'),
     languages: headerLanguages(introMaterials, t('pages.hub.contentPage.introPackage')),
-  },
-  {
-    text: t('pages.hub.contentPage.downloadTeachersBook'),
-    languages: headerLanguages(teachersGuideBook, t('pages.hub.contentPage.teachersBookPackage')),
   },
   {
     text: t('pages.hub.contentPage.downloadAll'),
