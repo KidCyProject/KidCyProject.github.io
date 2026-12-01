@@ -268,6 +268,8 @@ export const shared = {
         downloadGuide: 'Stáhnout metodickou příručku',
         downloadIntro: 'Stáhnout úvodní materiály',
         introPackage: 'Úvodní materiály',
+        downloadTeachersBook: "Stáhnout příručku pro učitele",
+        teachersBookPackage: "Příručka pro učitele",
         downloadAll: 'Stáhnout všechny materiály',
         downloadPackage: 'Stáhnout balíček',
 

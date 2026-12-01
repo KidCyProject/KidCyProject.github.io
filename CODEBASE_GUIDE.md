@@ -109,6 +109,7 @@ Everything under the Play button of a `game.astro` page is rendered by `GameSupp
 | Roblox place files | `public/materials/games-hub/experiences/` | `home.rbxl` = hub, plus `auth`, `data`, `social`, `malware`, `abuse`. Translations are inside each place → one file per game. Mapped to modules in `games.ts`. |
 | Video walkthroughs | `public/materials/games-hub/videos/` | `Roblox-Home.mp4` (hub) and `<module slug>/Roblox-<Game>-<Intro\|MG<n>\|Hints\|Finale>.mp4`. Discovered from disk on every render — dropping a file in is enough. Keep them ~720p H.264 (GitHub: 100 MB/file, Pages: ~1 GB site). |
 | Guides | `public/materials/introduction/<lang>/Roblox_<Developer\|Teacher\|Student>_Guide[_<LANG>].<pdf\|docx>` | English has no suffix. Only existing files are offered (language dropdown, or a plain button for one language; "Coming soon" when none). |
+| Teacher's Guide Book | `public/materials/introduction/<lang>/KidCy_Teachers_Guide_Book_<LANG>.pdf` | All languages incl. `_EN`. Linked by the header button on every module content page (`teachersGuideBook` in `src/data/modules.ts`); languages whose file is missing are left out of the dropdown. |
 
 `scripts/generate-zips.sh` skips `games-hub`. Guides placed in `introduction/<lang>/` also end up in the introductory-materials zip (that is how the script treats every file in that folder).
 

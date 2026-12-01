@@ -260,6 +260,8 @@ export const shared = {
         downloadGuide: 'Unterrichtsleitfaden herunterladen',
         downloadIntro: 'Einführungsmaterialien herunterladen',
         introPackage: 'Einführungsmaterialien',
+        downloadTeachersBook: "Handbuch für Lehrkräfte herunterladen",
+        teachersBookPackage: "Handbuch für Lehrkräfte",
         downloadAll: 'Alle Materialien herunterladen',
         downloadPackage: 'Paket herunterladen',
 

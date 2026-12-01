@@ -244,3 +244,12 @@ export const introMaterials: LanguagePackage = {
     { lang: 'de', href: '/materials/introduction/introduction-de.zip' },
   ],
 }
+
+// Teacher's Guide Book: one PDF per language, kept in the introduction folder
+// (public/materials/introduction/<lang>/KidCy_Teachers_Guide_Book_<LANG>.pdf).
+export const teachersGuideBook: LanguagePackage = {
+  languages: (['en', 'cs', 'no', 'lt', 'de'] as const).map(lang => ({
+    lang,
+    href: `/materials/introduction/${lang}/KidCy_Teachers_Guide_Book_${lang.toUpperCase()}.pdf`,
+  })),
+}

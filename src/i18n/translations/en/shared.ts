@@ -260,6 +260,8 @@ export const shared = {
         downloadGuide: 'Download Teaching Guide',
         downloadIntro: 'Download Introductory Materials',
         introPackage: 'Introductory Materials',
+        downloadTeachersBook: "Download Teacher's Guide Book",
+        teachersBookPackage: "Teacher's Guide Book",
         downloadAll: 'Download All Materials',
         downloadPackage: 'Download Package',
 

@@ -268,6 +268,8 @@ export const shared = {
         downloadGuide: 'Atsisiųsti mokymo vadovą',
         downloadIntro: 'Atsisiųsti įvadinę medžiagą',
         introPackage: 'Įvadinė medžiaga',
+        downloadTeachersBook: "Atsisiųsti mokytojo vadovą",
+        teachersBookPackage: "Mokytojo vadovas",
         downloadAll: 'Atsisiųsti visą medžiagą',
         downloadPackage: 'Atsisiųsti paketą',
 
