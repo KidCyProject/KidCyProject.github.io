@@ -369,7 +369,7 @@ Every package and translated material opens a **language menu** (EN · CS · NO 
 <details>
 <summary><b>For developers — running and checking the site</b></summary>
 
-The site is a static [Astro](https://astro.build) project (Node 22.12 or newer).
+The site is a static [Astro](https://astro.build) project (Node 22.23.4 or newer).
 
 ```bash
 npm ci               # install
