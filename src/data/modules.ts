@@ -14,8 +14,6 @@ function hasGameFile(slug: string): boolean {
 
 export type ModuleId = 'dc' | 'ap' | 'at' | 'dp' | 'se' | 'mw' | 'dm'
 
-/** Teaching guide package, one zip per language. */
-export type TeachingGuideAsset = LanguagePackage
 
 export interface ModuleData {
   id: ModuleId
@@ -25,7 +23,6 @@ export interface ModuleData {
   videos: number
   challenges: number
   games: number
-  teachingGuide: TeachingGuideAsset
   /** "Download All Materials" package, one zip per language. */
   materialsPackage: LanguagePackage
 }
@@ -39,15 +36,6 @@ export const modules: ModuleData[] = [
     videos: getModuleVideoCount('dc'),
     challenges: hasChallengeFile('digital-citizenship') ? 1 : 0,
     games: hasGameFile('digital-citizenship') ? 1 : 0,
-    teachingGuide: {
-      languages: [
-        { lang: 'en', href: '/materials/digital-citizenship/teaching-guide/teaching-guide-en.zip' },
-        { lang: 'cs', href: '/materials/digital-citizenship/teaching-guide/teaching-guide-cs.zip' },
-        { lang: 'no', href: '/materials/digital-citizenship/teaching-guide/teaching-guide-no.zip' },
-        { lang: 'lt', href: '/materials/digital-citizenship/teaching-guide/teaching-guide-lt.zip' },
-        { lang: 'de', href: '/materials/digital-citizenship/teaching-guide/teaching-guide-de.zip' },
-      ],
-    },
     materialsPackage: {
       languages: [
         { lang: 'en', href: '/materials/digital-citizenship/digital-citizenship-en.zip' },
@@ -66,15 +54,6 @@ export const modules: ModuleData[] = [
     videos: getModuleVideoCount('ap'),
     challenges: hasChallengeFile('attacker-perspective') ? 1 : 0,
     games: hasGameFile('attacker-perspective') ? 1 : 0,
-    teachingGuide: {
-      languages: [
-        { lang: 'en', href: '/materials/attacker-perspective/teaching-guide/teaching-guide-en.zip' },
-        { lang: 'cs', href: '/materials/attacker-perspective/teaching-guide/teaching-guide-cs.zip' },
-        { lang: 'no', href: '/materials/attacker-perspective/teaching-guide/teaching-guide-no.zip' },
-        { lang: 'lt', href: '/materials/attacker-perspective/teaching-guide/teaching-guide-lt.zip' },
-        { lang: 'de', href: '/materials/attacker-perspective/teaching-guide/teaching-guide-de.zip' },
-      ],
-    },
     materialsPackage: {
       languages: [
         { lang: 'en', href: '/materials/attacker-perspective/attacker-perspective-en.zip' },
@@ -93,15 +72,6 @@ export const modules: ModuleData[] = [
     videos: getModuleVideoCount('at'),
     challenges: hasChallengeFile('authentication') ? 1 : 0,
     games: hasGameFile('authentication') ? 1 : 0,
-    teachingGuide: {
-      languages: [
-        { lang: 'en', href: '/materials/authentication/teaching-guide/teaching-guide-en.zip' },
-        { lang: 'cs', href: '/materials/authentication/teaching-guide/teaching-guide-cs.zip' },
-        { lang: 'no', href: '/materials/authentication/teaching-guide/teaching-guide-no.zip' },
-        { lang: 'lt', href: '/materials/authentication/teaching-guide/teaching-guide-lt.zip' },
-        { lang: 'de', href: '/materials/authentication/teaching-guide/teaching-guide-de.zip' },
-      ],
-    },
     materialsPackage: {
       languages: [
         { lang: 'en', href: '/materials/authentication/authentication-en.zip' },
@@ -120,15 +90,6 @@ export const modules: ModuleData[] = [
     videos: getModuleVideoCount('dp'),
     challenges: hasChallengeFile('data-privacy') ? 1 : 0,
     games: hasGameFile('data-privacy') ? 1 : 0,
-    teachingGuide: {
-      languages: [
-        { lang: 'en', href: '/materials/data-privacy/teaching-guide/teaching-guide-en.zip' },
-        { lang: 'cs', href: '/materials/data-privacy/teaching-guide/teaching-guide-cs.zip' },
-        { lang: 'no', href: '/materials/data-privacy/teaching-guide/teaching-guide-no.zip' },
-        { lang: 'lt', href: '/materials/data-privacy/teaching-guide/teaching-guide-lt.zip' },
-        { lang: 'de', href: '/materials/data-privacy/teaching-guide/teaching-guide-de.zip' },
-      ],
-    },
     materialsPackage: {
       languages: [
         { lang: 'en', href: '/materials/data-privacy/data-privacy-en.zip' },
@@ -147,15 +108,6 @@ export const modules: ModuleData[] = [
     videos: getModuleVideoCount('se'),
     challenges: hasChallengeFile('social-engineering') ? 1 : 0,
     games: hasGameFile('social-engineering') ? 1 : 0,
-    teachingGuide: {
-      languages: [
-        { lang: 'en', href: '/materials/social-engineering/teaching-guide/teaching-guide-en.zip' },
-        { lang: 'cs', href: '/materials/social-engineering/teaching-guide/teaching-guide-cs.zip' },
-        { lang: 'no', href: '/materials/social-engineering/teaching-guide/teaching-guide-no.zip' },
-        { lang: 'lt', href: '/materials/social-engineering/teaching-guide/teaching-guide-lt.zip' },
-        { lang: 'de', href: '/materials/social-engineering/teaching-guide/teaching-guide-de.zip' },
-      ],
-    },
     materialsPackage: {
       languages: [
         { lang: 'en', href: '/materials/social-engineering/social-engineering-en.zip' },
@@ -174,15 +126,6 @@ export const modules: ModuleData[] = [
     videos: getModuleVideoCount('mw'),
     challenges: hasChallengeFile('malware') ? 1 : 0,
     games: hasGameFile('malware') ? 1 : 0,
-    teachingGuide: {
-      languages: [
-        { lang: 'en', href: '/materials/malware/teaching-guide/teaching-guide-en.zip' },
-        { lang: 'cs', href: '/materials/malware/teaching-guide/teaching-guide-cs.zip' },
-        { lang: 'no', href: '/materials/malware/teaching-guide/teaching-guide-no.zip' },
-        { lang: 'lt', href: '/materials/malware/teaching-guide/teaching-guide-lt.zip' },
-        { lang: 'de', href: '/materials/malware/teaching-guide/teaching-guide-de.zip' },
-      ],
-    },
     materialsPackage: {
       languages: [
         { lang: 'en', href: '/materials/malware/malware-en.zip' },
@@ -201,15 +144,6 @@ export const modules: ModuleData[] = [
     videos: getModuleVideoCount('dm'),
     challenges: hasChallengeFile('digital-misuse') ? 1 : 0,
     games: hasGameFile('digital-misuse') ? 1 : 0,
-    teachingGuide: {
-      languages: [
-        { lang: 'en', href: '/materials/digital-misuse/teaching-guide/teaching-guide-en.zip' },
-        { lang: 'cs', href: '/materials/digital-misuse/teaching-guide/teaching-guide-cs.zip' },
-        { lang: 'no', href: '/materials/digital-misuse/teaching-guide/teaching-guide-no.zip' },
-        { lang: 'lt', href: '/materials/digital-misuse/teaching-guide/teaching-guide-lt.zip' },
-        { lang: 'de', href: '/materials/digital-misuse/teaching-guide/teaching-guide-de.zip' },
-      ],
-    },
     materialsPackage: {
       languages: [
         { lang: 'en', href: '/materials/digital-misuse/digital-misuse-en.zip' },

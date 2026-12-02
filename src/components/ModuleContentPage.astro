@@ -9,7 +9,7 @@ import { downloadExists } from '../utils/fileInfo'
 import { VIDEO_META, isoDuration } from 'src/data/videoMeta'
 import { Icon } from 'astro-icon/components'
 import { localizePath } from 'src/i18n/i18n'
-import { getModule, introMaterials } from 'src/data/modules'
+import { getModule, introMaterials, teachersGuideBook } from 'src/data/modules'
 import type { ModuleId } from 'src/data/modules'
 import { modulePartsData, mergeParts, MATERIAL_LANGUAGE_LABELS, languageDownloadName } from 'src/data/moduleParts'
 import type { LanguagePackage, TranslationPart, TeachingGuide, RelatedModuleCard, MergedPart, MergedMaterial, MergedActivityStep, PartMeta } from 'src/data/moduleParts'
@@ -272,7 +272,7 @@ const moduleImages = {
                   data-download-menu
                   hidden
                 >
-                  {(currentModule.teachingGuide.languages ?? []).filter((file) => downloadExists(file.href)).map((file) => (
+                  {teachersGuideBook.languages.filter((file) => downloadExists(file.href)).map((file) => (
                     <li>
                       <a
                         class="mc-download-option"
@@ -1205,6 +1205,7 @@ const moduleImages = {
     gap: 0;
     flex-wrap: nowrap;
     overflow-x: auto;
+    overflow-y: hidden; /* overflow-x:auto alone makes y scrollable too */
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
     border-bottom: 2px solid color-mix(in oklab, var(--module-brand), white 70%);
@@ -1224,7 +1225,6 @@ const moduleImages = {
     background: none;
     border: none;
     border-bottom: 3px solid transparent;
-    margin-bottom: -2px;
     cursor: pointer;
     font-size: 1rem;
     font-weight: 600;
@@ -1927,6 +1927,7 @@ const moduleImages = {
       border-right: none;
       border-bottom: 2px solid color-mix(in oklab, var(--module-brand), white 70%);
       overflow-x: auto;
+      overflow-y: hidden;
       padding-right: var(--space-2xs);
       margin-bottom: var(--space-m);
     }
@@ -1936,7 +1937,7 @@ const moduleImages = {
       border-right-color: transparent;
       border-bottom: 3px solid transparent;
       margin-right: 0;
-      margin-bottom: -2px;
+      margin-bottom: 0;
       padding-right: 1rem;
     }
 
